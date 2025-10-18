@@ -1,0 +1,7 @@
+{
+  "name": "Saylani Welfare Chatbot",
+  "description": "A conversational chatbot to assist users with information about Saylani Welfare's Roti Bank, IT Training programs, and scheduling appointments. It simulates a guided conversation using Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
